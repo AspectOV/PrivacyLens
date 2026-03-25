@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ScreenCensor (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "ScreenCensor (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
